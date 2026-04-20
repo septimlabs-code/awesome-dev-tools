@@ -143,6 +143,7 @@ We encourage contributions from the community, so if you have a favorite develop
 - [ByteTools QR Generator](https://bytetools.io/qr-generator/) - Generate QR codes including WiFi QR codes. Works offline.
 - [ByteTools Regex Test](https://bytetools.io/regex-tester/) - Free regex test tool with real-time matching and examples.
 - [ByteTools URL Encoder](https://bytetools.io/url-encoder/) - Encode and decode URLs safely for query parameters and API endpoints.
+- [Septim Forge](https://septimforge.vercel.app/) - 22 client-side developer utilities (JSON formatter, JWT decoder, diff checker, SQL formatter, CSV/JSON conversion, regex tester, UUID, hash, Base64, minifier, and more). Zero server calls, no tracking. 16 free, 6 Pro for $9 lifetime. Published in response to the JSON Formatter Chrome extension adware incident of March 2026.
 
 ##### Client-side
 
